@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мои учебные работы</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+   <link rel="stylesheet" href="works.css?v=2">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg works-navbar sticky-top">
+    <div class="container">
+        <a class="navbar-brand back-link" href="index.html">← Вернуться на сайт</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#worksMenu" aria-controls="worksMenu"
+                aria-expanded="false" aria-label="Открыть меню">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+<div class="collapse navbar-collapse" id="worksMenu">
+    <div class="mobile-menu-title">Навигация по странице</div>
+<ul class="navbar-nav ms-auto">
+    <li class="nav-item">
+        <a class="nav-link" href="#lab-list">Выбрать лабораторную работу</a>
+    </li>
+    <li class="nav-item">
+        <a class="nav-link" href="#works">Работы</a>
+    </li>
+</ul>
+        </div>
+    </div>
+</nav>
+
+<main class="works-main-layout">
+    <section class="lab-section" id="lab-list">
+        <div class="container text-center">
+            <span class="section-label">МОИ УЧЕБНЫЕ ПРОЕКТЫ</span>
+            <h2>Выберите лабораторную работу</h2>
+            <p class="lab-description">Здесь собраны ссылки на все выполненные задания. Выберите интересующую вас работу.</p>
+            <div class="dropdown lab-dropdown">
+                <button class="btn lab-dropdown-button dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">Выбрать работу</button>
+                <ul class="dropdown-menu lab-dropdown-menu">
+            <li><a class="dropdown-item" href="https://valerija-davidovich.github.io/laborator1osn/" target="_blank" rel="noopener noreferrer">ЛР № 1 — Основы HTML</a></li>
+            <li><a class="dropdown-item" href="https://valerija-davidovich.github.io/laborator1dop/" target="_blank" rel="noopener noreferrer">ЛР № 1 — Мой город</a></li>
+            <li><a class="dropdown-item" href="https://valerija-davidovich.github.io/laborator2osn/" target="_blank" rel="noopener noreferrer">ЛР № 2-3 — HTML-таблицы</a></li>
+            <li><a class="dropdown-item" href="https://valerija-davidovich.github.io/laborator2dop/" target="_blank" rel="noopener noreferrer">ЛР № 2-3 — Автомобили Ford</a></li>
+            <li><a class="dropdown-item" href="https://valerija-davidovich.github.io/laborator3osn/" target="_blank" rel="noopener noreferrer">ЛР № 4 — CSS-селекторы</a></li>
+            <li><a class="dropdown-item" href="https://valerija-davidovich.github.io/laborator4osn/" target="_blank" rel="noopener noreferrer">ЛР № 5 — Flexbox</a></li>
+            <li><a class="dropdown-item" href="https://valerija-davidovich.github.io/laborator5osn/" target="_blank" rel="noopener noreferrer">ЛР № 6 — CSS Grid</a></li>
+            <li><a class="dropdown-item" href="https://valerija-davidovich.github.io/laborator6osn/" target="_blank" rel="noopener noreferrer">ЛР № 7 — JavaScript</a></li>
+            <li><a class="dropdown-item" href="https://valerija-davidovich.github.io/laborator7osn/" target="_blank" rel="noopener noreferrer">ЛР № 8 — DOM и To-Do List</a></li>
+            <li><a class="dropdown-item" href="https://valerija-davidovich.github.io/laborator8osn/" target="_blank" rel="noopener noreferrer">ЛР № 9 — Асинхронный JavaScript</a></li>
+            <li><a class="dropdown-item" href="https://valerija-davidovich.github.io/laborator9osn/" target="_blank" rel="noopener noreferrer">ЛР № 10 — jQuery</a></li>
+            <li><a class="dropdown-item" href="https://valerija-davidovich.github.io/laborator10osn/" target="_blank" rel="noopener noreferrer">ЛР № 11 — Bootstrap</a></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="works-section" id="works">
+        <div class="container">
+<div class="section-intro text-center">
+    <span class="section-label">МОЙ ПУТЬ В ВЕБ-ДИЗАЙНЕ</span>
+    <h1>Посмотрите, с чего я начинала</h1>
+                <p>Каждая работа — это новый опыт, освоенные технологии и ещё один шаг в изучении веб-разработки.</p>
+            </div>
+            <div id="worksCarousel" class="carousel slide" data-bs-ride="false">
+                <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <div class="work-card">
+                        <img src="osn1.png" class="work-image" alt="Обязанности по дому каждого кота">
+                        <div class="work-card-body">
+                            <span class="work-number">ЛАБОРАТОРНАЯ № 1 · ОСНОВНОЕ ЗАДАНИЕ</span>
+                            <h2>Обязанности по дому каждого кота</h2>
+                            <p>Создание первой HTML-страницы с использованием заголовков, списков, текстового оформления и изображений.</p>
+                            <a href="https://valerija-davidovich.github.io/laborator1osn/" target="_blank" rel="noopener noreferrer" class="work-link">Посмотреть работу →</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="work-card">
+                        <img src="dop1.png" class="work-image" alt="Индивидуальная работа о городе">
+                        <div class="work-card-body">
+                            <span class="work-number">ЛАБОРАТОРНАЯ № 1 · ДОПОЛНИТЕЛЬНОЕ ЗАДАНИЕ</span>
+                            <h2>Мой город: история и достопримечательности</h2>
+                            <p>Информационная HTML-страница о городе с историей, достопримечательностями, символикой, картой и новостями.</p>
+                            <a href="https://valerija-davidovich.github.io/laborator1dop/" target="_blank" rel="noopener noreferrer" class="work-link">Посмотреть работу →</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="work-card">
+                        <img src="osn2.png" class="work-image" alt="Сравнение автомобилей">
+                        <div class="work-card-body">
+                            <span class="work-number">ЛАБОРАТОРНАЯ № 2-3 · ОСНОВНОЕ ЗАДАНИЕ</span>
+                            <h2>Сравнение Lamborghini, Voyah и Jaguar</h2>
+                            <p>Создание HTML-таблицы для сравнения автомобилей с использованием заголовков, ячеек и дополнительных сведений.</p>
+                            <a href="https://valerija-davidovich.github.io/laborator2osn/" target="_blank" rel="noopener noreferrer" class="work-link">Посмотреть работу →</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="work-card">
+                        <img src="dop2.png" class="work-image" alt="Обзор автомобилей Ford">
+                        <div class="work-card-body">
+                            <span class="work-number">ЛАБОРАТОРНАЯ № 2-3 · ДОПОЛНИТЕЛЬНОЕ ЗАДАНИЕ</span>
+                            <h2>Ford: подробный обзор моделей</h2>
+                            <p>Страница с характеристиками автомобилей Ford: техническими параметрами, габаритами, безопасностью и оснащением.</p>
+                            <a href="https://valerija-davidovich.github.io/laborator2dop/" target="_blank" rel="noopener noreferrer" class="work-link">Посмотреть работу →</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="work-card">
+                        <img src="osn3.png" class="work-image" alt="Работа с CSS-селекторами">
+                        <div class="work-card-body">
+                            <span class="work-number">ЛАБОРАТОРНАЯ № 4 · ОСНОВНОЕ ЗАДАНИЕ</span>
+                            <h2>CSS-селекторы: магия цвета и оформления</h2>
+                            <p>Стилизация HTML-страницы с помощью различных CSS-селекторов: классов, идентификаторов, атрибутов и псевдоклассов.</p>
+                            <a href="https://valerija-davidovich.github.io/laborator3osn/" target="_blank" rel="noopener noreferrer" class="work-link">Посмотреть работу →</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="work-card">
+                        <img src="osn4.png" class="work-image" alt="Позиционирование и Flexbox">
+                        <div class="work-card-body">
+                            <span class="work-number">ЛАБОРАТОРНАЯ № 5 · ОСНОВНОЕ ЗАДАНИЕ</span>
+                            <h2>Flexbox: управление расположением элементов</h2>
+                            <p>Создание страницы с использованием блочной модели, позиционирования элементов и принципов Flexbox.</p>
+                            <a href="https://valerija-davidovich.github.io/laborator4osn/" target="_blank" rel="noopener noreferrer" class="work-link">Посмотреть работу →</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="work-card">
+                        <img src="osn5.png" class="work-image" alt="Работа с CSS Grid">
+                        <div class="work-card-body">
+                            <span class="work-number">ЛАБОРАТОРНАЯ № 6 · ОСНОВНОЕ ЗАДАНИЕ</span>
+                            <h2>CSS Grid: создание сеточной структуры</h2>
+                            <p>Разработка веб-страницы с помощью CSS Grid и Flexbox: размещение заголовка, боковой панели, контента и футера.</p>
+                            <a href="https://valerija-davidovich.github.io/laborator5osn/" target="_blank" rel="noopener noreferrer" class="work-link">Посмотреть работу →</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="work-card">
+                        <img src="osn6.png" class="work-image" alt="Простые скрипты JavaScript">
+                        <div class="work-card-body">
+                            <span class="work-number">ЛАБОРАТОРНАЯ № 7 · ОСНОВНОЕ ЗАДАНИЕ</span>
+                            <h2>JavaScript: первые шаги в программировании</h2>
+                            <p>Практическая работа с функциями, числами, строками, объектами и массивами, а также методами forEach() и map().</p>
+                            <a href="https://valerija-davidovich.github.io/laborator6osn/" target="_blank" rel="noopener noreferrer" class="work-link">Посмотреть работу →</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="work-card">
+                        <img src="osn7.png" class="work-image" alt="Интерактивный список задач">
+                        <div class="work-card-body">
+                            <span class="work-number">ЛАБОРАТОРНАЯ № 8 · ОСНОВНОЕ ЗАДАНИЕ</span>
+                            <h2>To-Do List: интерактивный список задач</h2>
+                            <p>Создание динамического списка задач с помощью JavaScript и DOM: добавление, удаление и отметка выполненных задач.</p>
+                            <a href="https://valerija-davidovich.github.io/laborator7osn/" target="_blank" rel="noopener noreferrer" class="work-link">Посмотреть работу →</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="work-card">
+                        <img src="osn8.png" class="work-image" alt="Асинхронный JavaScript">
+                        <div class="work-card-body">
+                            <span class="work-number">ЛАБОРАТОРНАЯ № 9 · ОСНОВНОЕ ЗАДАНИЕ</span>
+                            <h2>Асинхронный JavaScript: работа с API</h2>
+                            <p>Изучение async/await и получение данных с помощью fetch: взаимодействие с публичными API и загрузка курсов валют.</p>
+                            <a href="https://valerija-davidovich.github.io/laborator8osn/" target="_blank" rel="noopener noreferrer" class="work-link">Посмотреть работу →</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="work-card">
+                        <img src="osn9.png" class="work-image" alt="Работа с jQuery">
+                        <div class="work-card-body">
+                            <span class="work-number">ЛАБОРАТОРНАЯ № 10 · ОСНОВНОЕ ЗАДАНИЕ</span>
+                            <h2>jQuery: интерактивность и работа с элементами страницы</h2>
+                            <p>Применение библиотеки jQuery: изменение HTML-элементов, обработка событий, проверка форм и динамическое добавление пунктов.</p>
+                            <a href="https://valerija-davidovich.github.io/laborator9osn/" target="_blank" rel="noopener noreferrer" class="work-link">Посмотреть работу →</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="work-card">
+                        <img src="osn10.png" class="work-image" alt="Адаптивная верстка с Bootstrap">
+                        <div class="work-card-body">
+                            <span class="work-number">ЛАБОРАТОРНАЯ № 11 · ОСНОВНОЕ ЗАДАНИЕ</span>
+                            <h2>Bootstrap: адаптивная сетка и компоновка блоков</h2>
+                            <p>Создание адаптивной веб-страницы с помощью Bootstrap: сетка, колонки, отступы и порядок отображения блоков на разных устройствах.</p>
+                            <a href="https://valerija-davidovich.github.io/laborator10osn/" target="_blank" rel="noopener noreferrer" class="work-link">Посмотреть работу →</a>
+                        </div>
+                    </div>
+                </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#worksCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Предыдущая работа</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#worksCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Следующая работа</span>
+                </button>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="works-footer">
+    <p>Мой путь в веб-разработке · От первых шагов к новым возможностям ♡</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+    // Размытый фон для мобильного меню
+const mobileMenu = document.querySelector('#worksMenu');
+
+mobileMenu.addEventListener('show.bs.collapse', function () {
+    document.body.classList.add('mobile-menu-open');
+});
+
+mobileMenu.addEventListener('hidden.bs.collapse', function () {
+    document.body.classList.remove('mobile-menu-open');
+});
+    // Подсветка раздела при выборе пункта верхнего меню
+    let highlightTimer;
+
+    const navigationLinks = document.querySelectorAll(
+        '.works-navbar a[href="#works"], .works-navbar a[href="#lab-list"]'
+    );
+
+    navigationLinks.forEach(link => {
+        link.addEventListener('click', function () {
+
+            // Убираем предыдущую подсветку
+            document.querySelectorAll('.section-highlight').forEach(section => {
+                section.classList.remove('section-highlight');
+            });
+
+            // Отменяем предыдущий таймер
+            clearTimeout(highlightTimer);
+
+            const targetSection = document.querySelector(this.getAttribute('href'));
+
+            if (targetSection) {
+                targetSection.classList.add('section-highlight');
+
+                // Убираем подсветку через 1,2 секунды
+                highlightTimer = setTimeout(() => {
+                    targetSection.classList.remove('section-highlight');
+                }, 1200);
+            }
+
+            // Закрываем мобильное меню после выбора раздела
+            const menu = document.querySelector('#worksMenu');
+
+            if (menu.classList.contains('show')) {
+                bootstrap.Collapse.getOrCreateInstance(menu).hide();
+            }
+        });
+    });
+</script>
+
+</body>
+</html>

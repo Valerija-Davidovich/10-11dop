@@ -1,0 +1,866 @@
+
+/* =========================================
+   ОБЩИЕ СТИЛИ
+   ========================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    background: #FCF8F8;
+    color: #4A2B35;
+
+    height: 100vh;
+    height: 100dvh;
+
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+
+/* =========================================
+   ВЕРХНЯЯ НАВИГАЦИЯ
+   ========================================= */
+
+.works-navbar {
+    flex: 0 0 auto;
+    background: #fff;
+    border-bottom: 1px solid #F9DFDF;
+    box-shadow: 0 3px 15px rgba(74, 43, 53, .05);
+    padding: 10px 0;
+}
+
+.works-navbar .container {
+    max-width: 100%;
+    padding-left: 30px;
+    padding-right: 30px;
+}
+
+.works-navbar .navbar-brand {
+    color: #8E6B77;
+    font-weight: 600;
+    font-size: 15px;
+}
+
+.works-navbar .navbar-brand:hover {
+    color: #D48585;
+}
+
+.works-navbar .navbar-collapse {
+    justify-content: flex-end;
+}
+
+.works-navbar .navbar-nav {
+    align-items: center;
+}
+
+.works-navbar .nav-link {
+    color: #4A2B35;
+    font-weight: 600;
+    font-size: 15px;
+    padding: 10px 15px;
+    border-radius: 12px;
+    transition: .3s;
+}
+
+.works-navbar .nav-link:hover {
+    color: #D48585;
+    background: #FBEFEF;
+}
+
+.works-navbar .navbar-toggler {
+    border-color: #F5AFAF;
+}
+
+.works-navbar .navbar-toggler:focus {
+    box-shadow: 0 0 0 3px rgba(245, 175, 175, .25);
+}
+
+
+/* =========================================
+   ОСНОВНОЕ РАСПОЛОЖЕНИЕ СТРАНИЦЫ
+   ========================================= */
+
+.works-main-layout {
+    flex: 1 1 auto;
+    min-height: 0;
+    height: 0;
+
+    display: grid;
+    grid-template-columns: minmax(280px, .8fr) minmax(0, 1.7fr);
+
+    width: 100%;
+    overflow: hidden;
+    align-items: stretch;
+}
+
+
+/* =========================================
+   ЛЕВАЯ СЕКЦИЯ — ВЫБОР ЛАБОРАТОРНОЙ
+   ========================================= */
+
+.lab-section {
+    min-width: 0;
+    min-height: 0;
+    height: 100%;
+
+    padding: clamp(18px, 4vh, 42px) 30px;
+
+    background: #FBEFEF;
+    text-align: center;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+
+    overflow: hidden;
+}
+
+.lab-section .container {
+    width: 100%;
+}
+
+.section-label {
+    display: inline-block;
+    color: #D48585;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.lab-section h2 {
+    color: #4A2B35;
+    font-size: clamp(23px, 2.5vw, 36px);
+    font-weight: 800;
+    font-style: italic;
+    letter-spacing: -1px;
+    margin-bottom: 0;
+}
+
+.lab-description {
+    max-width: 650px;
+    margin: 8px auto 0;
+    color: #8E6B77;
+    font-size: 14px;
+    line-height: 1.45;
+}
+
+
+/* =========================================
+   КНОПКА ВЫБОРА ЛАБОРАТОРНОЙ
+   ========================================= */
+
+.lab-dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.lab-dropdown-button {
+    margin-top: 30px;
+    padding: 14px 30px;
+
+    border: 1px solid #D48585;
+    border-radius: 30px;
+
+    background: linear-gradient(135deg, #D48585, #E89B9B);
+    color: #fff;
+
+    font-weight: 600;
+
+    box-shadow: 0 6px 18px rgba(212, 133, 133, .25);
+    transition: .3s;
+}
+
+.lab-dropdown-button:hover,
+.lab-dropdown-button:focus,
+.lab-dropdown-button.show {
+    background: #4A2B35;
+    border-color: #4A2B35;
+    color: #fff;
+
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(74, 43, 53, .2);
+}
+
+
+/* =========================================
+   ВЫПАДАЮЩИЙ СПИСОК ЛАБОРАТОРНЫХ
+   ========================================= */
+
+.lab-dropdown-menu {
+    min-width: 290px;
+    max-width: calc(100vw - 40px);
+    max-height: 350px;
+
+    padding: 10px;
+
+    background: linear-gradient(145deg, #fff, #FBEFEF);
+
+    border: 1px solid #F5AFAF;
+    border-radius: 18px;
+
+    box-shadow: 0 12px 30px rgba(74, 43, 53, .16);
+
+    overflow-y: auto !important;
+    overflow-x: hidden !important;
+
+    /* Полоса прокрутки скрыта */
+    scrollbar-width: none !important;
+    -ms-overflow-style: none !important;
+
+    z-index: 1000;
+}
+
+/* Скрытие полосы в Chrome, Edge и Safari */
+.lab-dropdown-menu::-webkit-scrollbar {
+    display: none !important;
+    width: 0 !important;
+    height: 0 !important;
+}
+
+/* Расположение списка непосредственно под кнопкой */
+.lab-dropdown-menu[data-bs-popper] {
+    top: 100% !important;
+    left: 50% !important;
+    right: auto !important;
+    margin-top: 10px !important;
+    transform: translateX(-50%) !important;
+}
+
+/* Плавное появление списка */
+.lab-dropdown-menu.show {
+    animation: dropdownOpen .25s ease forwards;
+}
+
+@keyframes dropdownOpen {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+.lab-dropdown-menu .dropdown-item {
+    padding: 11px 14px;
+    margin-bottom: 3px;
+
+    border-radius: 10px;
+
+    color: #4A2B35;
+    font-size: 14px;
+    font-weight: 500;
+
+    white-space: normal;
+
+    transition: background .25s, color .25s, padding-left .25s;
+}
+
+.lab-dropdown-menu .dropdown-item:hover,
+.lab-dropdown-menu .dropdown-item:focus {
+    background: #F5DADA;
+    color: #A85F70;
+    padding-left: 19px;
+}
+
+.lab-dropdown-menu .dropdown-divider {
+    border-color: #E8BABA;
+    opacity: .8;
+    margin: 7px 5px;
+}
+
+
+/* =========================================
+   ПРАВАЯ СЕКЦИЯ — УЧЕБНЫЕ РАБОТЫ
+   ========================================= */
+
+.works-section {
+    min-width: 0;
+    min-height: 0;
+    height: 100%;
+
+    padding: clamp(16px, 3vh, 35px) 35px;
+
+    background: #FCF8F8;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    overflow: hidden;
+}
+
+.works-section .container {
+    width: 100%;
+    max-width: 100%;
+}
+
+.section-intro {
+    margin-bottom: clamp(10px, 1.8vh, 22px);
+}
+
+.section-intro h1 {
+    color: #4A2B35;
+    font-size: clamp(23px, 2.5vw, 36px);
+    font-weight: 800;
+    font-style: italic;
+    letter-spacing: -1px;
+}
+
+.section-intro p {
+    max-width: 650px;
+    margin: 8px auto 0;
+
+    color: #8E6B77;
+    font-size: 14px;
+    line-height: 1.45;
+}
+
+
+/* =========================================
+   КАРТОЧКИ РАБОТ
+   ========================================= */
+
+.work-card {
+    width: 100%;
+    max-width: 850px;
+
+    margin: 0 auto;
+
+    background: #fff;
+
+    border: 1px solid #F9DFDF;
+    border-radius: 24px;
+
+    overflow: hidden;
+
+    box-shadow: 0 12px 35px rgba(74, 43, 53, .08);
+}
+
+.work-image {
+    display: block;
+
+    width: 100%;
+    height: clamp(130px, 29vh, 300px);
+
+    object-fit: contain;
+    object-position: center;
+
+    background: #FBEFEF;
+}
+
+.work-card-body {
+    padding: clamp(12px, 2vh, 22px) 24px;
+    text-align: center;
+}
+
+.work-number {
+    display: block;
+
+    margin-bottom: 7px;
+
+    color: #D48585;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.work-card-body h2 {
+    color: #4A2B35;
+    font-size: clamp(17px, 1.8vw, 22px);
+    font-weight: 700;
+
+    margin-bottom: 8px;
+}
+
+.work-card-body p {
+    max-width: 650px;
+
+    margin: 0 auto 12px;
+
+    color: #8E6B77;
+
+    font-size: 14px;
+    line-height: 1.45;
+}
+
+.work-link {
+    display: inline-block;
+
+    padding: 9px 18px;
+
+    background: #D48585;
+    color: #fff;
+
+    border-radius: 30px;
+
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+
+    transition: .3s;
+}
+
+.work-link:hover {
+    background: #4A2B35;
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+
+/* =========================================
+   КАРУСЕЛЬ
+   ========================================= */
+
+#worksCarousel {
+    width: 100%;
+    max-width: 1000px;
+
+    min-height: 0;
+
+    margin: 0 auto;
+}
+
+#worksCarousel .carousel-control-prev,
+#worksCarousel .carousel-control-next {
+    width: 8%;
+}
+
+#worksCarousel .carousel-control-prev-icon,
+#worksCarousel .carousel-control-next-icon {
+    width: 35px;
+    height: 35px;
+
+    padding: 8px;
+
+    border-radius: 50%;
+
+    background-color: #D48585;
+    background-size: 55%;
+
+    box-shadow: 0 3px 10px rgba(74, 43, 53, .15);
+}
+
+
+/* =========================================
+   ПОДСВЕТКА СЕКЦИЙ
+   ========================================= */
+
+#works,
+#lab-list {
+    scroll-margin-top: 85px;
+    transition: box-shadow .4s ease;
+}
+
+#works.section-highlight,
+#lab-list.section-highlight {
+    box-shadow:
+        inset 0 0 0 3px #E89B9B,
+        inset 0 0 0 7px rgba(245, 175, 175, .18);
+}
+
+
+/* =========================================
+   ПОДВАЛ
+   ========================================= */
+
+.works-footer {
+    flex: 0 0 auto;
+
+    padding: 12px 15px;
+
+    background: #4A2B35;
+    color: #fff;
+
+    text-align: center;
+}
+
+.works-footer p {
+    margin: 0;
+    font-size: 13px;
+}
+
+
+/* =========================================
+   НЕВЫСОКИЕ ЭКРАНЫ
+   ========================================= */
+
+@media (max-height: 760px) and (min-width: 901px) {
+
+    .works-navbar {
+        padding-top: 8px;
+        padding-bottom: 8px;
+    }
+
+    .lab-section {
+        padding: 18px 22px;
+    }
+
+    .works-section {
+        padding: 16px 24px;
+    }
+
+    .work-image {
+        height: 23vh;
+    }
+
+    .section-intro {
+        margin-bottom: 10px;
+    }
+
+    .work-card-body {
+        padding: 10px 18px 14px;
+    }
+
+    .work-card-body p {
+        margin-bottom: 9px;
+    }
+}
+
+
+/* =========================================
+   ПЛАНШЕТЫ И ТЕЛЕФОНЫ
+   ========================================= */
+
+@media (max-width: 900px) {
+
+    html,
+    body {
+        height: auto;
+        min-height: 100%;
+    }
+
+    body {
+        min-height: 100vh;
+        min-height: 100dvh;
+
+        height: auto;
+
+        overflow-x: hidden;
+        overflow-y: auto;
+    }
+
+    .works-main-layout {
+        display: grid;
+        grid-template-columns: 1fr;
+
+        flex: 0 0 auto;
+
+        height: auto;
+        min-height: 0;
+
+        overflow: visible;
+    }
+
+    .lab-section,
+    .works-section {
+        height: auto;
+        min-height: 0;
+
+        overflow: visible;
+    }
+
+    .lab-section {
+        padding: 35px 20px;
+    }
+
+    .works-section {
+        padding: 35px 20px 45px;
+    }
+
+    .work-image {
+        height: clamp(180px, 35vh, 300px);
+    }
+
+    .works-footer {
+        padding: 20px 12px;
+    }
+
+    .works-navbar .container {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    .works-navbar .navbar-collapse {
+        justify-content: flex-start;
+    }
+
+    .works-navbar .navbar-nav {
+        align-items: flex-start;
+    }
+}
+
+
+/* =========================================
+   МАЛЕНЬКИЕ ТЕЛЕФОНЫ
+   ========================================= */
+
+@media (max-width: 480px) {
+
+    .lab-dropdown-menu {
+        min-width: 260px;
+        max-width: calc(100vw - 40px);
+    }
+
+    .work-image {
+        height: 220px;
+    }
+
+    .work-card {
+        border-radius: 18px;
+    }
+
+    .work-card-body {
+        padding: 20px 15px 24px;
+    }
+
+    .work-card-body h2 {
+        font-size: 19px;
+    }
+
+    .work-card-body p {
+        font-size: 14px;
+    }
+
+    .work-number {
+        font-size: 9px;
+        line-height: 1.5;
+    }
+
+    #worksCarousel .carousel-control-prev,
+    #worksCarousel .carousel-control-next {
+        width: 9%;
+    }
+
+    #worksCarousel .carousel-control-prev-icon,
+    #worksCarousel .carousel-control-next-icon {
+        width: 28px;
+        height: 28px;
+    }
+}
+/* Центрируем список и опускаем его под кнопку */
+.lab-dropdown-menu {
+    left: 50% !important;
+    right: auto !important;
+    top: calc(100% + 10px) !important;
+    bottom: auto !important;
+    transform: translateX(-50%) !important;
+    margin: 0 !important;
+}
+/* Выравнивание верхних надписей двух секций */
+.lab-section {
+    padding-top: 25px !important;
+}
+
+.works-section {
+    justify-content: flex-start !important;
+    padding-top: 25px !important;
+}
+
+.section-intro {
+    margin-top: 0 !important;
+    margin-bottom: 12px !important;
+}
+
+.section-intro .section-label {
+    margin-bottom: 10px;
+}
+/* Растягиваем правую секцию на всю доступную высоту */
+.works-section {
+    height: 100% !important;
+    min-height: 0 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: flex-start !important;
+}
+
+.works-section > .container {
+    flex: 1 1 auto !important;
+    min-height: 0 !important;
+    height: 100% !important;
+    display: flex !important;
+    flex-direction: column !important;
+}
+
+/* Карусель занимает всё оставшееся место */
+#worksCarousel {
+    flex: 1 1 auto !important;
+    min-height: 0 !important;
+    height: auto !important;
+    display: flex !important;
+    flex-direction: column !important;
+}
+
+#worksCarousel .carousel-inner {
+    flex: 1 1 auto !important;
+    min-height: 0 !important;
+    height: 100% !important;
+}
+
+#worksCarousel .carousel-item {
+    height: 100% !important;
+}
+/* Стрелки карусели не перекрывают карточки */
+#worksCarousel {
+    position: relative;
+    padding-left: 55px;
+    padding-right: 55px;
+}
+
+#worksCarousel .carousel-control-prev {
+    left: 0;
+    width: 45px;
+}
+
+#worksCarousel .carousel-control-next {
+    right: 0;
+    width: 45px;
+}
+
+#worksCarousel .carousel-inner {
+    width: 100%;
+    overflow: hidden;
+}
+
+#worksCarousel .carousel-control-prev,
+#worksCarousel .carousel-control-next {
+    z-index: 5;
+}
+/* Стабильное раскрытие списка на мобильных устройствах */
+@media (max-width: 900px) {
+
+    .lab-dropdown {
+        position: relative !important;
+    }
+
+    .lab-dropdown-menu[data-bs-popper],
+    .lab-dropdown-menu {
+        position: absolute !important;
+        top: calc(100% + 10px) !important;
+        left: 50% !important;
+        right: auto !important;
+        bottom: auto !important;
+        transform: translateX(-50%) !important;
+        margin: 0 !important;
+        animation: none !important;
+    }
+
+    .lab-dropdown-menu.show {
+        animation: none !important;
+    }
+
+    .lab-dropdown-button,
+    .lab-dropdown-button:hover,
+    .lab-dropdown-button:focus {
+        transform: none !important;
+    }
+}
+/* =========================================
+   МОБИЛЬНОЕ МЕНЮ — ЦЕНТРАЛЬНОЕ ОКНО
+   ========================================= */
+
+@media (max-width: 991.98px) {
+
+    /* Навигация поверх размытого фона */
+    .works-navbar {
+        position: sticky;
+        top: 0;
+        z-index: 1030 !important;
+    }
+
+    /* Размываем страницу при открытом меню */
+    body.mobile-menu-open::after {
+        content: "";
+        position: fixed;
+        inset: 0;
+        background: rgba(74, 43, 53, 0.35);
+        backdrop-filter: blur(7px);
+        -webkit-backdrop-filter: blur(7px);
+        z-index: 1025;
+    }
+
+    /* Само меню */
+    #worksMenu,
+    #worksMenu.collapsing,
+    #worksMenu.show {
+        position: fixed !important;
+        top: 50% !important;
+        left: 50% !important;
+        width: min(88vw, 380px) !important;
+        max-height: 75dvh;
+        overflow-y: auto;
+
+        padding: 28px 22px !important;
+        margin: 0 !important;
+
+        background: #fff !important;
+        border: 1px solid #F9DFDF;
+        border-radius: 24px;
+        box-shadow: 0 15px 50px rgba(74, 43, 53, .2);
+
+        transform: translate(-50%, -50%) !important;
+        z-index: 1040 !important;
+
+        transition: none !important;
+    }
+
+    #worksMenu:not(.show):not(.collapsing) {
+        display: none !important;
+    }
+
+    #worksMenu .navbar-nav {
+        align-items: stretch !important;
+        gap: 10px;
+    }
+
+    #worksMenu .nav-link {
+        text-align: center;
+        padding: 14px 12px;
+        border-radius: 14px;
+        background: #FBEFEF;
+    }
+
+    .mobile-menu-title {
+        display: block;
+        margin-bottom: 20px;
+        text-align: center;
+        color: #D48585;
+        font-size: 13px;
+        font-weight: 700;
+        letter-spacing: 2px;
+    }
+
+    .works-navbar .navbar-toggler {
+        position: relative;
+        z-index: 1050;
+    }
+}
+/* Заголовок мобильного меню скрыт на ноутбуках */
+.mobile-menu-title {
+    display: none;
+}
+
+@media (max-width: 991.98px) {
+    .mobile-menu-title {
+        display: block;
+    }
+}
